@@ -4,12 +4,13 @@ Weekly intelligence reports on AI automation, voice agents, tools, and vertical 
 
 ## Latest Report
 
-- [2026-11-02 — Week of November 2, 2026](trends/2026-11-02.md)
+- [2026-11-09 — Week of November 9, 2026](trends/2026-11-09.md)
 
 ## All Reports
 
 | Date | Highlights |
 |------|-----------|
+| [2026-11-09](trends/2026-11-09.md) | ElevenLabs Nov 2: SFX v3 + Eleven Realtime for all workspaces + PVC on v4 + realtime entity redaction + noisy env detection, VapiCon Nov 11–12 SF (OpenAI realtime talk + sentiment demo), n8n 2.47.0 agent version history + app publishing tools + MCP expansion, Make Grid on all paid plans + MCP server for agents, NAIC AI Risk Evaluation Supplement v7.0 vote Nov 14–17 (insurance urgency), 173 AI insurance bills across 37 states, outcome-first messaging now dominant agency pitch strategy |
 | [2026-11-02](trends/2026-11-02.md) | ElevenLabs Eleven Realtime GA (v1 Max 570ms, 98.8% benchmark) + Realtime Translation API alpha (90+ languages, Oct 21), VAPI GPT-Live beta + traffic splitting + VapiCon Nov 11–12 SF, n8n 2.46.x series (IdP role mapping, execution:read security patch, migration guidance), Make prompt caching + scenario version control, state AI health insurance law wave (5+ states), insurance compliance AI as new niche, n8n 3.0 migration as billable service, AEO/GEO now standard agency offer |
 | [2026-10-26](trends/2026-10-26.md) | Salesforce Hunter AI outbound agent (Oct 16), ElevenLabs Eleven Realtime 570ms latency + v4 Turbo #1 Speech Arena, n8n 2.44–2.45 (WhatsApp channels, SharePoint Trigger, durable scheduler), n8n 3.0 imminent (migration service opportunity), Make Maia builds workflows from plain language, Tairex clinical AI framework (Oct 21), agentic clinic paperwork (PYMNTS Oct 26), AEO replaces SEO as primary content strategy, $1,500 audit as SMB entry offer |
 | [2026-10-19](trends/2026-10-19.md) | ElevenAgents Architect alpha (voice-controlled agent builder), ElevenLabs Brand Kit GA + Instant Soundtracks (Oct 15), n8n 2.44 (Vertex AI + Microsoft Foundry relabeling), n8n 3.0 release ambiguous (breaking changes imminent), Pennsylvania HB 1925 + NAIC AI supplement final Nov 2026, DTRE + Moveli proptech launches (Oct 15), EliseAI Apollo agentic property ops, Bland AI Twilio official partner, "human perspective" > "AI-powered" in agency messaging |
