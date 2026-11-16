@@ -4,12 +4,13 @@ Weekly intelligence reports on AI automation, voice agents, tools, and vertical 
 
 ## Latest Report
 
-- [2026-11-09 — Week of November 9, 2026](trends/2026-11-09.md)
+- [2026-11-16 — Week of November 16, 2026](trends/2026-11-16.md)
 
 ## All Reports
 
 | Date | Highlights |
 |------|-----------|
+| [2026-11-16](trends/2026-11-16.md) | ElevenAI app (Nov 11–13 NYC Summit): meeting notes + dictation + 90 langs, Interaction Engine previewed + Memory/Routines coming; VAPI Agent Loop early access (Nov 11): simulate 100s of calls + human approval before deploy; Retell GPT-Live-1 (Nov 2): real-time voice + tools + KB; ServiceNow Autonomous CRM Engine (Nov 12): AI-guided Salesforce→ServiceNow migration in weeks; n8n 2.48.0 Apps canvas + Claude Opus 5.5 default + App–Assistant linking; NAIC AI Risk Supplement vote live (Nov 14–17), 27 states + DC adopted; Legal AI: Blue J $176M + Legora $550M + Wordsmith $70M; AEO specificity kills generic content |
 | [2026-11-09](trends/2026-11-09.md) | ElevenLabs Nov 2: SFX v3 + Eleven Realtime for all workspaces + PVC on v4 + realtime entity redaction + noisy env detection, VapiCon Nov 11–12 SF (OpenAI realtime talk + sentiment demo), n8n 2.47.0 agent version history + app publishing tools + MCP expansion, Make Grid on all paid plans + MCP server for agents, NAIC AI Risk Evaluation Supplement v7.0 vote Nov 14–17 (insurance urgency), 173 AI insurance bills across 37 states, outcome-first messaging now dominant agency pitch strategy |
 | [2026-11-02](trends/2026-11-02.md) | ElevenLabs Eleven Realtime GA (v1 Max 570ms, 98.8% benchmark) + Realtime Translation API alpha (90+ languages, Oct 21), VAPI GPT-Live beta + traffic splitting + VapiCon Nov 11–12 SF, n8n 2.46.x series (IdP role mapping, execution:read security patch, migration guidance), Make prompt caching + scenario version control, state AI health insurance law wave (5+ states), insurance compliance AI as new niche, n8n 3.0 migration as billable service, AEO/GEO now standard agency offer |
 | [2026-10-26](trends/2026-10-26.md) | Salesforce Hunter AI outbound agent (Oct 16), ElevenLabs Eleven Realtime 570ms latency + v4 Turbo #1 Speech Arena, n8n 2.44–2.45 (WhatsApp channels, SharePoint Trigger, durable scheduler), n8n 3.0 imminent (migration service opportunity), Make Maia builds workflows from plain language, Tairex clinical AI framework (Oct 21), agentic clinic paperwork (PYMNTS Oct 26), AEO replaces SEO as primary content strategy, $1,500 audit as SMB entry offer |
