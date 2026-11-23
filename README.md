@@ -4,12 +4,13 @@ Weekly intelligence reports on AI automation, voice agents, tools, and vertical 
 
 ## Latest Report
 
-- [2026-11-16 — Week of November 16, 2026](trends/2026-11-16.md)
+- [2026-11-23 — Week of November 23, 2026](trends/2026-11-23.md)
 
 ## All Reports
 
 | Date | Highlights |
 |------|-----------|
+| [2026-11-23](trends/2026-11-23.md) | Anthropic IPO on Nasdaq (ANT, Nov 19): $83/share, $81.3B raised, record-largest IPO, closes Day 1 at $97.17 (+17%); ElevenLabs acquires Kotoba Technologies ($100M, Nov 16): Japanese voice AI, Koto model powers Salesforce Agentforce Voice in Japanese; Bland AI FedRAMP 20x Class C cert (Nov 17): only voice platform in standard stack with government clearance; VAPI adds Reson8 transcriber + Soniox stt-rt-v6 + 9 multilingual GPT-Live voices; n8n 3.0/3.1 beta (stable Dec): npm/npx dropped, Function/Cron/Interval nodes removed, 60s code timeout — migration-as-a-service opportunity NOW; AMA AI liability framework (Nov 10): vendors carry liability, physicians protected; ServiceNow Salesforce-rival data AI (Nov 19); FlowForma Agent Trust governance hub (Nov 18); "AI as risk management" replaces "AI as efficiency" in regulated vertical pitches |
 | [2026-11-16](trends/2026-11-16.md) | ElevenAI app (Nov 11–13 NYC Summit): meeting notes + dictation + 90 langs, Interaction Engine previewed + Memory/Routines coming; VAPI Agent Loop early access (Nov 11): simulate 100s of calls + human approval before deploy; Retell GPT-Live-1 (Nov 2): real-time voice + tools + KB; ServiceNow Autonomous CRM Engine (Nov 12): AI-guided Salesforce→ServiceNow migration in weeks; n8n 2.48.0 Apps canvas + Claude Opus 5.5 default + App–Assistant linking; NAIC AI Risk Supplement vote live (Nov 14–17), 27 states + DC adopted; Legal AI: Blue J $176M + Legora $550M + Wordsmith $70M; AEO specificity kills generic content |
 | [2026-11-09](trends/2026-11-09.md) | ElevenLabs Nov 2: SFX v3 + Eleven Realtime for all workspaces + PVC on v4 + realtime entity redaction + noisy env detection, VapiCon Nov 11–12 SF (OpenAI realtime talk + sentiment demo), n8n 2.47.0 agent version history + app publishing tools + MCP expansion, Make Grid on all paid plans + MCP server for agents, NAIC AI Risk Evaluation Supplement v7.0 vote Nov 14–17 (insurance urgency), 173 AI insurance bills across 37 states, outcome-first messaging now dominant agency pitch strategy |
 | [2026-11-02](trends/2026-11-02.md) | ElevenLabs Eleven Realtime GA (v1 Max 570ms, 98.8% benchmark) + Realtime Translation API alpha (90+ languages, Oct 21), VAPI GPT-Live beta + traffic splitting + VapiCon Nov 11–12 SF, n8n 2.46.x series (IdP role mapping, execution:read security patch, migration guidance), Make prompt caching + scenario version control, state AI health insurance law wave (5+ states), insurance compliance AI as new niche, n8n 3.0 migration as billable service, AEO/GEO now standard agency offer |
