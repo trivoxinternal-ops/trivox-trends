@@ -4,12 +4,13 @@ Weekly intelligence reports on AI automation, voice agents, tools, and vertical 
 
 ## Latest Report
 
-- [2026-12-21 — Week of December 21, 2026](trends/2026-12-21.md)
+- [2026-12-28 — Week of December 28, 2026](trends/2026-12-28.md)
 
 ## All Reports
 
 | Date | Highlights |
 |------|-----------|
+| [2026-12-28](trends/2026-12-28.md) | Holiday lull, no confirmed vendor releases; Holland & Knight: 22+ states enacted ~35 AI-in-healthcare laws, AI can't be sole basis for claim denial; FSMB draft AI oversight (Dec 8); 2027 outlook: vertical specialization + outcome pricing; Retell dialer / VAPI Simulations (unconfirmed); offer ladder + human-review compliance add-on as actions |
 | [2026-12-21](trends/2026-12-21.md) | Make Knowledge (Dec 15) + Make AI Web Search billing split (Dec 10–11); ElevenLabs Dubbing v2.5 (sings, 90+ langs) + 6 new SDKs; Missouri bill bars sole-AI coverage decisions, Indiana Medicaid AI flagged $69M; Retell from $0.07/min; thin news week — human-in-the-loop compliance add-on + cost audits as actions |
 | [2026-12-14](trends/2026-12-14.md) | Claude Duet GA (Dec 10, US-only): proactive work agent picks up tasks without prompting — sell as "AI employee" onboarding; GPT-6.3 Astra (Dec 11); Google Gemini agent global + "minis" with team email identities; Salesforce Agent Identity GA (Dec 8); ElevenLabs Voiceover Studio gone (Dec 4), ElevenAI desktop app (Dec 9); VAPI billing change Dec 15; n8n 3.0 Docker-only stable confirmed; Whalesync MCP-native workflow builder; EY survey: 99% of orgs had AI agent incidents, only 6% have controls — "safe AI partner" positioning unlocked; AI agent financial breach (15.6M records, 54 hrs) dominates news cycle; agent governance audit as $1,500 entry offer |
 | [2026-12-07](trends/2026-12-07.md) | ChatGPTforce launch (Salesforce + OpenAI, Dec 2–5): voice-controlled CRM + dots agents + MuleSoft MCP Bridge in ChatGPT; OpenAI retiring custom GPTs Dec 11; n8n 3.0 stable default on Cloud/Docker Dec 1–2 (migration window CLOSED, last call for client remediations); ElevenAgents PCI + HIPAA Zero Retention Mode GA; VAPI Agent Loop early access (simulate 500 calls + human approval); Retell Tell-1 proprietary voice LLM + Conductor observability; EU Product Liability Directive transposing Dec 2026 (AI liability now strict, healthcare urgency); Milliman Forward-Deployed Actuary + OpenAI + Strada partnership (insurance Dec 2); Harvey 70%+ Am Law 10 penetration (mid-market legal wide open); outcome language > AI jargon confirmed by Lindy case study; funnel-stage message matching now the conversion lever |
